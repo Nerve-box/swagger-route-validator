@@ -37,25 +37,25 @@ function validateParameters(parameters: RouteDefinition['parameters'], req: Requ
           failIf(parameters[i].required === true, `Value is required and was not provided`);
           break;
         }
-        validateValue(`cookie.${pName}`, cookies[pName], parameters[i].schema, noop, context);
+        validateValue(`cookie.${pName}`, cookies[pName], parameters[i], noop, context);
         break;
       case 'header':
         if (req.get(pName) === null) {
           failIf(parameters[i].required === true, `Value is required and was not provided`);
           break;
         }
-        validateValue(`header.${pName}`, req.get(pName), parameters[i].schema, noop, context);
+        validateValue(`header.${pName}`, req.get(pName), parameters[i], noop, context);
         break;
       case 'path':
         if (failIf(req.params?.[pName] === undefined, `Value is required and was not provided`)) break;
-        validateValue(`path.${pName}`, req.params[pName], parameters[i].schema, context.coerce ? v => req.params[pName] = v : noop, context);
+        validateValue(`path.${pName}`, req.params[pName], parameters[i], context.coerce ? v => req.params[pName] = v : noop, context);
         break;
       case 'query':
         if (req.query?.[pName] === undefined) {
           failIf(parameters[i].required === true, `Value is required and was not provided`);
           break;
         }
-        validateValue(`query.${pName}`, req.query?.[pName], parameters[i].schema, context.coerce ? v => req.query ? req.query[pName] = v : req.query = { [pName]: v } : noop, context);
+        validateValue(`query.${pName}`, req.query?.[pName], parameters[i], context.coerce ? v => req.query ? req.query[pName] = v : req.query = { [pName]: v } : noop, context);
         break;
       default:
         throw new Error(`Invalid parameter location value ${pLoc}`);
