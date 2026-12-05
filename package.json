@@ -1,6 +1,6 @@
 {
   "name": "swagger-route-validator",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "description": "The fastest openapi validation middleware",
   "main": "bin/index.js",
   "type": "module",
@@ -39,17 +39,16 @@
   "author": "Frederic Charette <fredericcharette@gmail.com>",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.0.0",
     "@types/express": "^5.0.0",
     "@types/node": "^26.6.0",
-    "@types/eslint": "^9.6.0",
-    "@typescript-eslint/eslint-plugin": "^8.71.0",
-		"@typescript-eslint/parser": "^8.71.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+		"@typescript-eslint/parser": "^8.74.0",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "esbuild":"^0.28.2",
-    "eslint": "^10.11.0",
-    "express": "^5.2.0",
+    "eslint": "^10.16.0",
+    "express": "^5.3.0",
     "husky": "^9.1.0"
   }
 }

@@ -1,8 +1,16 @@
 # Changelog
 
-## [v5.0.0] -
+## [v5.0.1] - 2026-12-05
 
 commit [#](https://github.com/fed135/swagger-route-validator/commits)
+
+### Hotfix
+
+- Avoid digging `schema` property twice in `validateRequest` 
+
+## [v5.0.0] - 2026-10-22
+
+commit [cf53061](https://github.com/Nerve-box/swagger-route-validator/commit/cf5306160693f115d3a5f1f659fc74f44941098f)
 
 ### Changelog
 
@@ -37,7 +45,7 @@ commit [#](https://github.com/fed135/swagger-route-validator/commits)
 
 ## [v4.0.0] - 2026-10-06
 
-commit [#](https://github.com/fed135/swagger-route-validator/commits)
+commit [d9ac172](https://github.com/Nerve-box/swagger-route-validator/commit/d9ac17234ff8a90b4a19e621a9f8c4d24604f16f)
 
 ### Changelog
 
